@@ -28,6 +28,8 @@
 	- http://caniuse.com/#feat=serviceworkers
 - is Service Worker ready?
 	- https://jakearchibald.github.io/isserviceworkerready/
+- ServiceWorker Cookbook
+	- https://serviceworke.rs/
 - The offline cookbook（offline 詳解）
 	- https://jakearchibald.com/2014/offline-cookbook
 例如：
