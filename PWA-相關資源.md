@@ -123,3 +123,7 @@ https://github.com/GoogleChrome/lighthouse
 
 lighthouse 介紹
 https://developers.google.com/web/tools/lighthouse/
+***
+
+Q5: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
+A: 可以，基本做法就是把 request 暫存到 IndexDB，等到上線後再發出。
