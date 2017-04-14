@@ -47,28 +47,6 @@
 	- https://github.com/goldhand/sw-precache-webpack-plugin
 -  sw-precache? sw-toolbox? What's the difference?
 	- https://github.com/GoogleChrome/sw-precache/blob/master/sw-precache-and-sw-toolbox.md
-***
-
-## Anna Su 分享資源
-
-### 簡報
-- PWA 與 Service Worker (2017/01/23【F2E&RGBA Meetup】所分享的簡報)
-	- https://www.slideshare.net/newstory0113/pwa-html5
-### 範例
-- simple-pwa-demo
-	- https://github.com/AnnaSu/simple-pwa-demo
-
-- PWA To-Do List with Vanilla JS
-	- https://github.com/AnnaSu/todolist-pwa-demo
-
-- PWA To-Do List with Vanilla JS (sw-precache)
-	- https://github.com/AnnaSu/todolist-pwa-demo/tree/sw-precache
-
-- PWA To-Do List with Vanilla JS (sw-precache-webpack-plugin)
-	- https://github.com/AnnaSu/todolist-pwa-demo/tree/sw-precache-webpack-plugin
-
-- PWA To-Do List with React/Redux
-	- https://github.com/AnnaSu/todolist-pwa-demo-react
 
 ***
 ## Q&A
@@ -140,3 +118,27 @@ A: 可以修改 cacheId 的值來變更 cache 名稱，或者修改檔案命名�
 Q6: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
 
 A: 可以，基本做法就是把 request 暫存到 IndexDB，等到上線後再發出。
+
+***
+
+## Anna Su 分享資源
+
+### 簡報
+- PWA 與 Service Worker (2017/01/23【F2E&RGBA Meetup】所分享的簡報)
+	- https://www.slideshare.net/newstory0113/pwa-html5
+### 範例
+- simple-pwa-demo
+	- https://github.com/AnnaSu/simple-pwa-demo
+
+- PWA To-Do List with Vanilla JS
+	- https://github.com/AnnaSu/todolist-pwa-demo
+
+- PWA To-Do List with Vanilla JS (sw-precache)
+	- https://github.com/AnnaSu/todolist-pwa-demo/tree/sw-precache
+
+- PWA To-Do List with Vanilla JS (sw-precache-webpack-plugin)
+	- https://github.com/AnnaSu/todolist-pwa-demo/tree/sw-precache-webpack-plugin
+
+- PWA To-Do List with React/Redux
+	- https://github.com/AnnaSu/todolist-pwa-demo-react
+
