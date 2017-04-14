@@ -73,6 +73,7 @@
 ***
 ## Q&A
 Q1: Service Worker 程式碼裡面的 self 是什麼？
+
 A: self 會指向 ServiceWorkerGlobalScope，一定要使用 self，才能找到對應的屬性以及註冊、快取等事件。
 
 資料來源：
@@ -82,6 +83,7 @@ http://stackoverflow.com/questions/38040044/should-i-use-self-or-this-in-service
 ***
 
 Q2: cache 有沒有容量限制？
+
 A: 可以參考這篇：What is the storage limit for a service worker?
 http://stackoverflow.com/questions/35242869/what-is-the-storage-limit-for-a-service-worker
 
@@ -105,6 +107,7 @@ https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/?
 ***
 
 Q3: 是否能自動產生 Service Worker 檔案?
+
 A: Yes，可以使用 sw-precache，或者搭配 webpack 使用 sw-precache-webpack-plugin。
 
 資料來源：
@@ -117,6 +120,7 @@ https://github.com/AnnaSu/todolist-pwa-demo/tree/sw-precache-webpack-plugin
 ***
 
 Q4: 是否有工具可以檢測 PWA 網站？
+
 A: 有的，官方有釋出 Lighthouse，可以針對 PWA 做評分。
 
 資料來源：
@@ -127,5 +131,12 @@ lighthouse 介紹
 https://developers.google.com/web/tools/lighthouse/
 ***
 
-Q5: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
+Q5: 如果 handler 設定為 cache only 之後，檔案突然需要變更怎麼辦？
+
+A: 可以修改 cacheId 的值來變更 cache 名稱，或者修改檔案命名，進一步取得新的 cache。
+
+***
+
+Q6: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
+
 A: 可以，基本做法就是把 request 暫存到 IndexDB，等到上線後再發出。
