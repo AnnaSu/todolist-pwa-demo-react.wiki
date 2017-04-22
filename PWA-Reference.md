@@ -19,9 +19,9 @@
 	- https://www.pwastats.com/
 ***
 ## PWA - 檢測 PWA 工具
-	- Lighthouse (由 Google 工程師所開發)
-		- https://developers.google.com/web/tools/lighthouse/
-		- https://github.com/GoogleChrome/lighthouse
+- Lighthouse (由 Google 工程師所開發)
+	- https://developers.google.com/web/tools/lighthouse/
+	- https://github.com/GoogleChrome/lighthouse
 ***
 ## PWA - Service Workers 介紹
 - Can I use Service Workers?
