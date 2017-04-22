@@ -115,9 +115,29 @@ A: 可以修改 cacheId 的值來變更 cache 名稱，或者修改檔案命名�
 
 ***
 
-Q6: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
+Q6: 分享中主要是藉由 Webpack plugin 產生出 service worker 的 js 檔，那麼這部分有推薦的 gulp plugin 嗎?
+
+可以參考 Google Developer Training: 
+https://google-developer-training.gitbooks.io/progressive-web-apps-ilt-codelabs/content/docs/lab_sw-precache_and_sw-toolbox.html#4
+
+DEMO: 
+https://github.com/GoogleChrome/sw-precache/blob/master/demo/gulpfile.js
+
+***
+
+Q7: 使用 POST 或 PUT method 的 API，也可以離線操作嗎？
 
 A: 可以，基本做法就是把 request 暫存到 IndexDB，等到上線後再發出。
+
+不過我也還沒有實作過，但可以參考：
+
+https://bitsofco.de/bitsofcode-pwa-part-2-instant-loading-with-indexeddb/
+
+https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/offline-for-pwa
+
+https://developers.google.com/web/fundamentals/getting-started/codelabs/push-notifications/
+
+https://github.com/GoogleChrome/samples/tree/gh-pages/push-messaging-and-notifications
 
 ***
 
