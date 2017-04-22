@@ -146,6 +146,8 @@ https://github.com/GoogleChrome/samples/tree/gh-pages/push-messaging-and-notific
 ### 簡報
 - PWA 與 Service Worker (2017/01/23【F2E&RGBA Meetup】所分享的簡報)
 	- https://www.slideshare.net/newstory0113/pwa-html5
+- PWA 應用 - 實現網站離線瀏覽 (2017/04/13【線上 React 讀書會】所分享的簡報)
+	- https://www.slideshare.net/newstory0113/pwa-75011567
 ### 範例
 - simple-pwa-demo
 	- https://github.com/AnnaSu/simple-pwa-demo
